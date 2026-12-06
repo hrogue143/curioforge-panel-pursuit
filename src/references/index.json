@@ -559,13 +559,13 @@
     },
     "Links": {
       "file": "links.webp",
-      "width": 252,
-      "height": 390,
-      "source": "https://www.adobe.com/learn/indesign/web/link-graphics",
-      "context": "An externally linked photograph is selected, with its Link Info section expanded.",
-      "versionEvidence": "Adobe’s desktop tutorial supplies this original Links screenshot. It predates the 2025 release and illustrates the shared list and Link Info controls.",
-      "cue": "The file list shows image thumbnails and filenames. The expanded Link Info section reports the selected file’s status and properties.",
-      "label": "Desktop reference"
+      "width": 486,
+      "height": 814,
+      "source": "https://community.adobe.com/questions-671/indesign-2025-links-display-as-grey-boxes-and-i-am-not-able-to-edit-or-relink-them-893143",
+      "context": "The Links tab is active beside Pages and Layers. A JPEG is selected on page 1, with Link Info open below the file list.",
+      "versionEvidence": "The original screenshot from this November 2024 Adobe Community report identifies Adobe InDesign 2025 in the application title bar.",
+      "cue": "Each row pairs a file thumbnail with a filename and a page reference. The toolbar and Link Info section act on the highlighted link.",
+      "label": "2025 screenshot"
     },
     "Object Styles": {
       "file": "object-styles.webp",
