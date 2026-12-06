@@ -1,0 +1,115 @@
+.id25.il{--il-body:#535353;--il-field:#454545;--il-rule:#3e3e3e;--il-line:#666;--il-text:#ededed;--il-dim:#c2c2c2;--il-select:#516a83;display:block;background:var(--il-body);color:var(--il-text);font:11.5px/1.28 'Segoe UI',Arial,sans-serif;letter-spacing:0;text-align:left;user-select:none}
+.id25.il *{box-sizing:border-box;min-width:0}
+.id25.il .il-glyph{width:16px;height:16px;display:inline-block;flex:none;vertical-align:middle;color:inherit}
+.id25.il .il-pad{padding:7px 9px}
+.id25.il .il-row,.id25.il .il-bar,.id25.il .il-footer,.id25.il .il-strip,.id25.il .il-parent,.id25.il .il-chk,.id25.il .il-cell{display:flex;align-items:center}
+.id25.il .il-row{min-height:22px;gap:5px}
+.id25.il .il-strip{gap:3px;min-height:22px}
+.id25.il .il-spacer{flex:1}
+.id25.il .il-dim{color:var(--il-dim)}
+.id25.il .il-muted{color:#a6a6a6}
+.id25.il .il-tiny{font-size:10.5px}
+.id25.il .il-field,.id25.il .il-select,.id25.il .il-button{display:inline-flex;align-items:center;gap:4px;min-height:19px;padding:1px 4px;border:1px solid #727272;border-radius:2px;color:var(--il-text);background:var(--il-field);font-variant-numeric:tabular-nums;white-space:nowrap}
+.id25.il .il-button{background:#575757;justify-content:center;padding:2px 7px}
+.id25.il .il-select{justify-content:space-between;gap:6px}
+.id25.il .il-select:after{content:'';border:3px solid transparent;border-top-color:#d5d5d5;border-bottom:0;margin-left:2px}
+.id25.il .il-spinner{display:inline-grid;gap:1px;padding-right:3px;border-right:1px solid #6c6c6c}
+.id25.il .il-spinner:before,.id25.il .il-spinner:after{content:'';display:block;width:0;height:0;border:3px solid transparent;border-top:0;border-bottom:3px solid #c8c8c8}
+.id25.il .il-spinner:after{transform:rotate(180deg)}
+.id25.il .il-chk{gap:5px;white-space:nowrap}
+.id25.il .il-check{height:12px;width:12px;flex:none;display:inline-grid;place-content:center;border:1px solid #bbb;border-radius:2px;background:#4c4c4c}
+.id25.il .il-check.checked{background:#487ccb;border-color:#7ca8e5}
+.id25.il .il-check .il-glyph{width:9px;height:9px;color:white}
+.id25.il .il-triangle{display:inline-block;height:0;width:0;border-top:3.5px solid transparent;border-bottom:3.5px solid transparent;border-left:4.5px solid #d4d4d4;flex:none;margin-inline:1px}
+.id25.il .il-triangle.is-open{transform:rotate(90deg)}
+.id25.il .il-footer{gap:10px;padding:4px 7px;min-height:24px;border-top:1px solid var(--il-rule);background:#4e4e4e;color:#e3e3e3;font-size:10.8px}
+.id25.il .il-footer .il-glyph{width:14px;height:14px}
+.id25.il .il-footer .il-fstat{margin-right:auto}
+.id25.il .il-section{padding:6px 9px;border-bottom:1px solid var(--il-rule)}
+.id25.il .il-section:last-child{border-bottom:0}
+.id25.il .il-section-name,.id25.il .il-head{display:block;font-weight:600;color:#f1f1f1;font-size:11px}
+.id25.il .il-head{padding:6px 9px;border-bottom:1px solid var(--il-rule)}
+.id25.il .il-section-name{margin-bottom:4px}
+.id25.il .il-ib{width:24px;height:23px;display:inline-grid;place-items:center;flex:none;border:1px solid transparent;border-radius:2px;color:#e1e1e1}
+.id25.il .il-ib.is-on{border-color:#919191;background:#373737}
+.id25.il .il-section-foot{display:flex;justify-content:flex-end;color:#ddd;height:12px}
+.id25.il .il-section-foot .il-glyph{width:15px;height:12px}
+.id25.il .il-parent{justify-content:space-between;min-height:24px;padding:2px 12px 2px 6px;border-bottom:1px solid #515151}
+.id25.il .il-parent-pages{display:flex;justify-content:flex-end}
+.id25.il .il-parent-pages i{display:inline-block;height:18px;width:13px;background:#f6f5f2;border:1px solid #252525}
+.id25.il .il-parent-pages i+i{border-left-width:0}
+.id25.il .il-page-scroll{padding:7px 8px 5px;display:grid;justify-items:center;border-top:3px double #343434;gap:6px}
+.id25.il .il-spread{display:grid;grid-template-columns:26px 26px;justify-content:center;gap:0;text-align:center}
+.id25.il .il-thumb{position:relative;width:26px;height:34px;border:1px solid #242424;display:inline-block;box-shadow:0 .5px 1px #242424;overflow:hidden;background:#e8e6d8}
+.id25.il .il-thumb:first-child:nth-last-child(2){grid-column:2}
+.id25.il .il-thumb svg{width:100%;height:100%;display:block}
+.id25.il .il-thumb .il-marker{position:absolute;top:0;background:#f0eee5;color:#1b1b1b;font:600 8px/9px Arial;padding:0 1px}
+.id25.il .il-marker.left{left:0}.id25.il .il-marker.right{right:0}
+.id25.il .il-pagenum{grid-column:1/-1;justify-self:center;line-height:12px;margin-top:2px;font-size:10px;padding:0 2px}
+.id25.il .il-pagenum.on{background:#3973a3;color:#fff;font-weight:600}
+.id25.il .il-spread .il-active{outline:1px solid #87abe0;outline-offset:-1px}
+.id25.il .il-layer{display:grid;grid-template-columns:21px 18px minmax(0,1fr) 20px 16px;align-items:stretch;min-height:22px;border-bottom:1px solid #5b5b5b;color:#e9e9e9}
+.id25.il .il-layer.is-on{background:var(--il-select);color:white}
+.id25.il .il-cell{justify-content:center}
+.id25.il .il-layer .il-cell:nth-child(-n+2){border-right:1px solid #474747}
+.id25.il .il-layer .il-cell .il-glyph{width:12px;height:12px}
+.id25.il .il-layer-name{display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;padding:2px 3px}
+.id25.il .il-layer-name .il-tag{display:inline-block;width:3px;flex:none;height:17px;background:var(--il-tag)}
+.id25.il .il-layer-name.child{padding-left:22px;font-size:10.8px}
+.id25.il .il-lsquare{width:7px;height:7px;border:1px solid #1f1f1f;background:transparent}
+.id25.il .il-lsquare.filled{background:var(--il-tag)}
+.id25.il .il-layer-space{height:27px}
+.id25.il .il-transform{display:grid;grid-template-columns:25px minmax(0,1fr) minmax(0,1fr) 15px;align-items:center;gap:3px 5px}
+.id25.il .il-anchor{display:grid;grid-template-columns:repeat(3,5px);gap:1px;align-self:center;justify-self:center}
+.id25.il .il-anchor i{width:5px;height:5px;border:1px solid #c4c4c4;background:#484848}
+.id25.il .il-anchor i.on{background:#fffbf0;border-color:white}
+.id25.il .il-tcell{display:flex;align-items:center;gap:3px;white-space:nowrap;justify-content:flex-end}
+.id25.il .il-tcell .il-field,.id25.il .il-tcell .il-select{width:calc(100% - 17px);min-height:18px}
+.id25.il .il-tcell .il-glyph{width:14px;height:14px;flex:none}
+.id25.il .il-tlink{display:grid;place-items:center;grid-column:4;grid-row:1/span 2;border-left:1px solid #9d9d9d;min-height:19px}
+.id25.il .il-tlink.lower{grid-row:3/span 2}
+.id25.il .il-tlink .il-glyph{width:11px;height:11px;background:#535353;margin-left:-1px}
+.id25.il .il-tmore{display:flex;justify-content:center;gap:12px;margin-top:4px}
+.id25.il .il-prop-line{display:flex;gap:6px;align-items:center;min-height:21px}
+.id25.il .il-prop-line>span:first-child{display:flex;gap:5px;align-items:center;min-width:63px}
+.id25.il .il-prop-line>span:first-child .il-glyph{height:14px;width:14px}
+.id25.il .il-prop-line u{text-underline-offset:2px}
+.id25.il .il-colorbox{display:inline-block;width:14px;height:14px;flex:none;background:white;border:1px solid #2b2b2b}
+.id25.il .il-colorbox.transparent{background:repeating-conic-gradient(#999 0% 25%,#e4e4e4 0% 50%) 0 0/6px 6px}
+.id25.il .il-status{display:grid;grid-template-columns:minmax(0,1fr) 27px 33px;align-items:stretch;min-height:21px;border-bottom:1px solid #5d5d5d}
+.id25.il .il-status .il-cell{border-left:1px solid #505050}
+.id25.il .il-status .il-glyph{width:14px;height:14px}
+.id25.il .il-link-name{display:flex;align-items:center;gap:6px;padding:1px 4px;overflow:hidden;white-space:nowrap}
+.id25.il .il-status.is-on,.id25.il .il-errline.is-on{background:var(--il-select)}
+.id25.il .il-link-header,.id25.il .il-link-header .il-cell{background:#474747;color:#dedede;border-color:#666}
+.id25.il .il-link-header .il-link-name{padding-left:7px}
+.id25.il .il-link-thumb{display:inline-flex;width:16px;height:16px;flex:none;align-items:center;justify-content:center;background:#ddd3b9;border:1px solid #353535;overflow:hidden}
+.id25.il .il-link-thumb svg{width:100%;height:100%}
+.id25.il .il-pagelink{color:#b7daf5;text-decoration:underline;text-underline-offset:2px}
+.id25.il .il-borderhead{display:flex;gap:6px;align-items:center;padding:4px 7px;background:#494949;border-block:1px solid var(--il-rule);font-weight:600;font-size:11px}
+.id25.il .il-details{padding:5px 8px 7px;display:grid;grid-template-columns:minmax(68px,0.9fr) minmax(0,1.7fr);gap:3px 8px;line-height:1.25;overflow:hidden}
+.id25.il .il-details .il-key{color:#cecece;text-align:right}
+.id25.il .il-wrapstrip,.id25.il .il-alignstrip{display:flex;align-items:center;gap:2px}
+.id25.il .il-wrapstrip .il-ib{width:26px;height:24px}
+.id25.il .il-wrapstrip .il-glyph{width:18px;height:18px}
+.id25.il .il-offsets{display:grid;grid-template-columns:1fr 16px 1fr;gap:3px 4px;align-items:center;margin:3px 0}
+.id25.il .il-offsets .il-tcell{justify-content:flex-start;gap:4px}
+.id25.il .il-alabel{font-size:11px;color:#eee;display:block;margin-bottom:3px}
+.id25.il .il-alignstrip{justify-content:space-between;gap:0}
+.id25.il .il-alignstrip .il-ib{height:22px;width:23px}
+.id25.il .il-alignstrip .il-glyph{width:16px;height:16px}
+.id25.il .il-atotarget{border-left:1px solid #717171;margin-left:2px;padding-left:4px;display:flex;gap:0;align-items:center}
+.id25.il .il-keyglyphs{display:flex;align-items:center;gap:1px}
+.id25.il .il-errhead,.id25.il .il-errline{display:grid;grid-template-columns:minmax(0,1fr) 32px;align-items:center}
+.id25.il .il-errhead{border-block:1px solid #707070;background:#4b4b4b;font-size:10.5px;min-height:18px}
+.id25.il .il-errhead span,.id25.il .il-errline span{padding-inline:5px}
+.id25.il .il-errline{min-height:19px;border-bottom:1px solid #535353;font-size:11px}
+.id25.il .il-errline .il-en{padding-left:var(--il-indent,6px);display:flex;align-items:center;gap:4px}
+.id25.il .il-errline .il-en .il-triangle{padding:0}
+.id25.il .il-pre-facts{padding:6px 8px;min-height:49px;font-size:10.8px}
+.id25.il .il-errmark{display:inline-flex;align-items:center;gap:5px}
+.id25.il .il-errmark .il-glyph{width:9px;height:9px}
+.id25.il .il-radio{display:inline-block;width:10px;height:10px;border:1px solid #c5c5c5;border-radius:50%;vertical-align:middle}
+.id25.il .il-radio.on{box-shadow:inset 0 0 0 2px #535353;background:#d2d2d2}
+
+.id25.il .il-mask{object-fit:contain}

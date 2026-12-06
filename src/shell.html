@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#222426">
+  <meta name="description" content="Practice finding panels in the Window menus of Adobe Illustrator, Photoshop, and InDesign 2025. A CurioForge classroom review game.">
+  <title>Panel Pursuit · CurioForge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='5' fill='%23222426'/%3E%3Cpath d='m2.5 8.8 11.5-6 11.5 6-11.5 6z' fill='%23a2e0d2'/%3E%3Cpath d='m3 14 11 5.8L25 14M3 19.4 14 25l11-5.6' fill='none' stroke='%2391d4c5' stroke-width='2'/%3E%3C/svg%3E">
+  <style>/* GAME_STYLES */</style>
+</head>
+<body>
+  <!-- ICON_BANK -->
+  <header class="workspace-header">
+    <div class="header-inner">
+      <div class="identity"><svg class="brand-mark" aria-hidden="true"><use href="#i-brand"></use></svg><strong>CurioForge</strong><span class="slash" aria-hidden="true">/</span><h1>Panel Pursuit</h1></div>
+      <nav class="header-actions" aria-label="Game controls">
+        <button id="change-program" class="head-btn" aria-label="Change program" title="Change program" hidden><i data-icon="programs"></i><span>Change program</span></button>
+        <button id="open-recap" class="head-btn" aria-label="Session recap" title="Session recap" hidden><i data-icon="list"></i><span>Session recap</span></button>
+        <button id="settings" class="head-btn" aria-haspopup="dialog" aria-label="Settings" title="Settings"><i data-icon="sliders"></i><span>Settings</span></button>
+        <button id="help" class="head-btn" aria-haspopup="dialog" aria-label="How to play" title="How to play"><i data-icon="help"></i><span>How to play</span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="lobby" class="lobby" aria-labelledby="lobby-heading">
+      <div class="lobby-panel">
+        <div class="lobby-copy">
+          <p class="eyebrow"><i data-icon="panels"></i>Adobe desktop · 2025</p>
+          <h2 id="lobby-heading" tabindex="-1">Which panel<br> would you open?</h2>
+          <p class="intro">Read the design brief. Find a panel in the <strong>Window</strong> menu, then open it to see what it does.</p>
+          <h3 class="choose-label">Choose a program</h3>
+          <div class="program-options">
+            <button data-edition="ai" class="program ai-choice"><svg aria-hidden="true" class="app-badge"><use href="#i-app-ai"></use></svg><span><strong>Illustrator</strong><small id="ai-count"></small></span></button>
+            <button data-edition="ps" class="program ps-choice"><svg aria-hidden="true" class="app-badge"><use href="#i-app-ps"></use></svg><span><strong>Photoshop</strong><small id="ps-count"></small></span></button>
+            <button data-edition="id" class="program id-choice"><svg aria-hidden="true" class="app-badge"><use href="#i-app-id"></use></svg><span><strong>InDesign</strong><small id="id-count"></small></span></button>
+          </div>
+          <p class="round-info"><i data-icon="list"></i><span id="lobby-length">8 briefs per round</span><span aria-hidden="true">·</span> First-try scoring</p>
+        </div>
+        <figure class="lobby-art">
+          <div class="preview-strip"><span><i data-icon="file"></i> Marsh Studies.ai</span><span class="preview-chip">Project preview</span></div>
+          <div class="lobby-mat"><div class="hero-sheet" id="hero-art"></div></div>
+          <figcaption><span class="ink-chips" aria-hidden="true"><b></b><b></b><b></b><b></b></span>Gulf Coast field guide</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="game" class="workspace" aria-label="Panel pursuit round" hidden>
+      <section class="pane brief" aria-labelledby="brief-heading">
+        <div class="pane-head"><span><i data-icon="book"></i>Design brief</span><span class="count" id="brief-count"></span></div>
+        <div class="brief-body">
+          <p id="brief-project" class="eyebrow">Gulf Coast field guide</p>
+          <h2 id="brief-heading" tabindex="-1"></h2>
+          <div id="instruction" class="instruction"><i data-icon="pointer"></i><span>Open <strong>Window</strong> and choose a panel.</span></div>
+          <div id="hint-wrap"><button class="text-btn" id="hint" aria-expanded="false" aria-controls="hint-text"><i data-icon="light"></i><span>Show a hint</span></button><p id="hint-text" class="hint-text" hidden></p></div>
+          <div id="brief-feedback" class="brief-feedback" hidden>
+            <p id="brief-verdict" class="verdict"></p><p id="brief-response"></p>
+            <div class="actions"><button class="primary" id="brief-action"></button><button class="secondary" id="reopen-panel">View panel</button></div>
+          </div>
+        </div>
+      </section>
+      <section class="pane studio" aria-label="Adobe practice workspace">
+        <div class="window-title"><svg class="app-badge" aria-hidden="true"><use id="app-badge" href="#i-app-ai"></use></svg><strong id="app-name">Illustrator 2025</strong><span class="window-context">Practice workspace</span></div>
+        <div class="menu-bar" role="group" aria-label="Application menus" id="menu-bar"></div>
+        <div class="doc-strip"><div class="doc-tab"><span id="doc-name"></span><svg aria-hidden="true" class="tab-close" viewBox="0 0 12 12"><path d="m3.2 3.2 5.6 5.6m0-5.6L3.2 8.8"/></svg></div></div>
+        <div id="pasteboard" class="pasteboard"><div class="ruler-x" aria-hidden="true"></div><div class="ruler-y" aria-hidden="true"></div><div id="art-views" class="art-views"></div></div>
+        <div class="art-controls"><span><i data-icon="compare"></i>Artwork view</span><div class="view-switch" role="group" aria-label="Artwork view"><button data-view="before">Before</button><button data-view="target">Target</button><button data-view="compare">Compare</button></div></div>
+        <p id="art-note" class="art-note"></p>
+      </section>
+      <section class="pane progress" aria-label="Round progress">
+        <div class="pane-head"><span><i data-icon="list"></i>Round progress</span><span class="count" id="completed"></span></div>
+        <div class="progress-body"><div id="marks" class="marks" aria-hidden="true"></div><div class="stat"><span>First-try points</span><strong id="points">0 / 8</strong></div></div>
+      </section>
+    </section>
+
+    <section id="results" class="pane results" aria-labelledby="results-heading" hidden>
+      <div class="result-lead"><div><p class="eyebrow" id="result-edition"></p><h2 id="results-heading" tabindex="-1">Round complete</h2><p id="result-copy"></p></div><div class="score"><strong id="score"></strong><span>first try</span></div></div>
+      <div class="actions result-actions"><button id="practice-misses" class="primary">Practice missed panels</button><button id="new-round" class="secondary">New round</button><button id="result-switch" class="secondary">Change program</button></div>
+      <h3 class="recap-heading">Panel review</h3><ol id="results-list" class="review-list"></ol>
+    </section>
+    <noscript>Enable JavaScript to play Panel Pursuit.</noscript>
+  </main>
+  <div id="root-menu" class="native-menu" role="menu" aria-label="Window" hidden></div>
+  <div id="sub-menu" class="native-menu sub-menu" role="menu" aria-label="Panel submenu" hidden></div>
+  <div id="live" role="status" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+
+  <dialog id="reveal" class="reveal-dialog" aria-labelledby="reveal-heading">
+    <div class="dialog-head"><span class="dialog-label"><i data-icon="panels"></i>Panel preview</span><button class="icon-only" data-close aria-label="Close panel preview"><i data-icon="close"></i></button></div>
+    <div class="reveal-layout">
+      <div class="panel-stage" id="panel-stage"></div>
+      <div class="reveal-copy"><p id="reveal-verdict" class="verdict"></p><h2 id="reveal-heading" tabindex="-1"></h2><p id="reveal-use" class="use-copy"></p><div class="visual-cue"><h3>Visual cue</h3><p id="reveal-cue"></p></div><p class="path" id="reveal-path"></p><div class="actions"><button id="reveal-primary" class="primary"></button><button id="reveal-secondary" class="text-btn"></button></div></div>
+    </div>
+  </dialog>
+  <dialog id="comparison" class="comparison-dialog" aria-labelledby="comparison-heading">
+    <div class="dialog-head"><h2 id="comparison-heading" tabindex="-1">Compare panels</h2><button class="icon-only" data-close aria-label="Close comparison"><i data-icon="close"></i></button></div>
+    <div class="compare-intro" id="comparison-prompt"></div><div class="compare-panels" id="compare-panels"></div><div class="dialog-foot"><button class="secondary" data-close>Back to artwork</button><button class="primary" id="compare-next">Next brief</button></div>
+  </dialog>
+  <dialog id="enlarged-panel" class="large-panel-dialog" aria-labelledby="enlarged-heading">
+    <div class="dialog-head"><h2 id="enlarged-heading"></h2><button class="icon-only" data-close aria-label="Close enlarged panel" autofocus><i data-icon="close"></i></button></div>
+    <div class="large-panel-stage" id="enlarged-stage" tabindex="0" role="region" aria-label="Enlarged panel detail"></div>
+  </dialog>
+  <dialog id="settings-dialog" class="small-dialog" aria-labelledby="settings-heading">
+    <div class="dialog-head"><h2 id="settings-heading">Settings</h2><button class="icon-only" data-close aria-label="Close settings"><i data-icon="close"></i></button></div>
+    <div class="dialog-body"><div class="pref"><label for="round-length">Round length<small>Applies when you start a new round.</small></label><select id="round-length"><option value="8">8 briefs</option><option value="16">16 briefs</option><option value="all">Every panel</option></select></div>
+    <div class="pref"><label for="sound">Sound effects<small>Play a short tone after a choice.</small></label><input id="sound" type="checkbox" role="switch"></div><div class="dialog-foot inline"><button id="request-restart" class="secondary" hidden>Restart round</button><button class="primary" data-close>Done</button></div></div>
+  </dialog>
+  <dialog id="restart-dialog" class="small-dialog" aria-labelledby="restart-heading">
+    <div class="dialog-head"><h2 id="restart-heading">Restart this round?</h2></div><div class="dialog-body"><p id="restart-note"></p><div class="actions"><button class="secondary" data-close autofocus>Keep playing</button><button id="restart-confirm" class="primary">Start new round</button></div></div>
+  </dialog>
+  <dialog id="help-dialog" class="small-dialog help-dialog" aria-labelledby="help-heading">
+    <div class="dialog-head"><h2 id="help-heading">How to play</h2><button class="icon-only" data-close aria-label="Close help"><i data-icon="close"></i></button></div>
+    <div class="dialog-body"><ol class="how-list">
+      <li><strong>Read the brief.</strong> Use Before, Target, or Compare to inspect the project. A hint describes a visual feature of the panel.</li>
+      <li><strong>Open Window.</strong> Scroll the desktop-style menu. For grouped panels, open the flyout and choose a panel.</li>
+      <li><strong>Inspect your choice.</strong> Every selection opens a panel preview. On a miss, try Window again or compare the two panels. A correct first choice earns one point.</li>
+    </ol><p class="keys"><strong>Keyboard</strong><br>Use Tab to reach Window. Press Enter to open it. Use ↑ / ↓ or W / S to move, → / ← for a submenu, Enter to choose, and Esc to close.</p>
+    <details class="references"><summary>About the panel previews</summary><p>A confirmed 2025 production image opens first when available. <strong>Practice file</strong> shows the panel reconstructed for Marsh Studies. <strong>Desktop reference</strong> identifies an image whose production build is unconfirmed. A beta is labeled separately. Use <strong>Enlarge</strong> to inspect small controls in either view.</p><p>Illustrator 29.x, Photoshop 26.x, and InDesign 20.x can show different controls as you change the selection, dock, or point release. The dark practice workspace uses Windows shortcuts. Reference images retain the workspace theme and panel state in the original capture. The practice menus cover the panels in this game.</p><details><summary>Panel references</summary><div id="sources" class="source-list"></div></details></details><div class="actions"><button class="primary" data-close>Done</button></div></div>
+  </dialog>
+  <dialog id="recap-dialog" class="small-dialog recap-dialog" aria-labelledby="recap-heading">
+    <div class="dialog-head"><h2 id="recap-heading">Session recap</h2><button class="icon-only" data-close aria-label="Close session recap"><i data-icon="close"></i></button></div><div class="dialog-body"><p id="recap-summary"></p><ol class="review-list" id="recap-list"></ol><div class="actions"><button class="primary" data-close>Back to game</button></div></div>
+  </dialog>
+  <script>/* GAME_CODE */</script>
+</body>
+</html>

@@ -1,0 +1,701 @@
+{
+  "ai": {
+    "Artboards": {
+      "file": "artboards.webp",
+      "source": "https://www.adobe.com/us/learn/illustrator/web/artboards-basics",
+      "context": "Essentials Classic workspace with eight named artboards.",
+      "versionEvidence": "Adobe’s August 2025 screen recording, 2:34. Both the macOS menu and the application title identify Adobe Illustrator 2025.",
+      "width": 241,
+      "height": 368,
+      "cue": "Each output sheet has its own number, name, and artboard symbol. The highlighted row identifies the active artboard."
+    },
+    "Gradient": {
+      "file": "gradient.webp",
+      "source": "https://www.adobe.com/learn/illustrator/web/color-gradients",
+      "context": "Floating panel for a linear gradient with three color stops.",
+      "versionEvidence": "Adobe’s August 2025 recording, 3:12. The application title reads Adobe Illustrator 2025.",
+      "width": 375,
+      "height": 431,
+      "cue": "The gradient ramp has stop handles below it and midpoint diamonds above. Selecting a stop exposes its location and opacity."
+    },
+    "Links": {
+      "file": "links.webp",
+      "source": "https://community.adobe.com/questions-652/illustrator-29-7-1-ignores-link-preferences-and-converts-all-links-to-embedded-images-automatically-816945",
+      "context": "File thumbnails and link controls at the top of the expanded panel.",
+      "versionEvidence": "The August 2025 report explicitly identifies Illustrator 29.7.1 on macOS. This crop ends above the file-location details.",
+      "width": 650,
+      "height": 158,
+      "cue": "Each row pairs a thumbnail with a placed filename. The icons under the list include the chain-shaped Relink control."
+    },
+    "Layers": {
+      "file": "layers.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/50557881-selection-reset-after-expand-dynamic-symbol",
+      "context": "Light interface with one expanded layer and six symbol instances. The eye, color, target, thumbnail, and disclosure columns are visible.",
+      "versionEvidence": "The recording identifies Adobe Illustrator 2025 in its application title.",
+      "width": 480,
+      "height": 513,
+      "cue": "Follow a row from the eye and colored layer strip on the left to its circular target on the right. The disclosure triangle reveals the objects inside."
+    },
+    "Image Trace": {
+      "file": "image-trace.webp",
+      "source": "https://community.adobe.com/questions-652/illustrator-live-trace-in-v2025-forces-75-path-simplicity-any-way-to-gain-back-the-control-813324",
+      "context": "Expanded panel from Preset through Ignore Color, with Outlines as the view. The lower information and action rows are outside this crop.",
+      "versionEvidence": "The source labels this production capture 29.1 and compares it directly with 28.7.2. A separate Adobe 29.0 release announcement confirms the expanded controls.",
+      "width": 278,
+      "height": 596,
+      "cue": "Find the tracing preset and the Paths, Corners, and Noise controls in Advanced. These govern how a raster image becomes paths."
+    },
+    "Align": {
+      "file": "align.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/49771289-color-picker-picks-a-color-behind-the-ok-button",
+      "context": "Expanded Align Objects, Distribute Objects, Distribute Spacing and Align To controls, docked beside Transform and Pathfinder.",
+      "versionEvidence": "The April 2025 recording identifies production Illustrator 29.4 on macOS.",
+      "width": 420,
+      "height": 240,
+      "cue": "Find the bars beside the rectangles in Align Objects. Distribute Objects and Distribute Spacing have their own rows below."
+    },
+    "Appearance": {
+      "file": "appearance.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/49771289-color-picker-picks-a-color-behind-the-ok-button",
+      "context": "A path with Stroke, Fill and nested Opacity entries in the dark workspace.",
+      "versionEvidence": "The April 2025 screen recording identifies Illustrator 29.4 on macOS.",
+      "width": 410,
+      "height": 303,
+      "cue": "Start with the Path row. Stroke and Fill expand into separate attributes, each with its own visibility eye and opacity."
+    },
+    "Color Guide": {
+      "file": "color-guide.webp",
+      "source": "https://community.adobe.com/bug-reports-655/there-s-something-very-wrong-with-the-color-guide-tool-panel-it-s-showing-completely-incorrect-swatches-the-preview-thumbnails-in-drop-down-do-not-match-at-all-the-actual-colors-when-you-open-a-palette-and-some-of-the-palettes-have-jumbled-colors-1625561/index1.html",
+      "context": "A close-up of the base color, harmony strip and Shades/Tints grid. The right edge and footer are outside this crop.",
+      "versionEvidence": "The contributor’s side-by-side workspace capture explicitly labels this Color Guide panel as Illustrator 29 and compares it with Illustrator 30.",
+      "width": 395,
+      "height": 240,
+      "cue": "A base-color swatch and a harmony strip sit above a grid arranged from shades to tints."
+    },
+    "Brushes": {
+      "file": "brushes.webp",
+      "source": "https://www.adobe.com/learn/illustrator/web/add-depth-to-your-designs",
+      "context": "Docked Brushes panel with calligraphic and pattern brush thumbnails and its action row.",
+      "versionEvidence": "The Adobe Learn production recording shows Adobe Illustrator 2025 in its title bar and Illustrator in the macOS application menu. The Brushes panel is visible at 2:50.",
+      "width": 252,
+      "height": 137,
+      "cue": "Look at the stroke silhouettes. The samples show how each brush paints along a path."
+    },
+    "Asset Export": {
+      "file": "asset-export.webp",
+      "source": "https://video.tv.adobe.com/v/3457816",
+      "context": "2025 beta reference. Empty Asset Export panel with the drop area, Export Settings, scale row and export controls.",
+      "versionEvidence": "Adobe’s April 2025 Learn tutorial identifies the application as Illustrator 2025 in its title bar, with Illustrator (Beta) in the macOS menu. The control arrangement matches the 29.8.1 production capture at https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/50607302-export-selections-format-settings-missing-illustra.",
+      "label": "2025 beta reference",
+      "width": 370,
+      "height": 698,
+      "cue": "The empty collection area accepts artwork. Below it, Export Settings lists each scale, suffix, and output format."
+    },
+    "Color": {
+      "file": "color.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/51595175-pasting-a-single-cmyk-channel-value-modifies-all-c",
+      "context": "Floating CMYK panel in a dark Windows workspace, with four sliders, numeric fields, a hex value, and the color spectrum.",
+      "versionEvidence": "The report explicitly identifies Illustrator 29.8.9 on Windows 11. The native floating dialog is cropped from the first, unannotated screenshot.",
+      "width": 240,
+      "height": 221,
+      "cue": "The overlapping fill and stroke squares sit beside four CMYK sliders. The color spectrum runs along the bottom."
+    },
+    "Swatches": {
+      "file": "swatches.webp",
+      "source": "https://community.adobe.com/questions-652/illustrator-swatches-window-i-like-the-new-features-but-816915",
+      "context": "Swatches in the tile view with recent colors, fill/stroke selector, and the Swatch Tiles group. Upper portion of the panel.",
+      "versionEvidence": "Aug 13, 2025 discussion about the just-released Illustrator Swatches redesign. The original, unmodified screenshot is the second image; the first is a proposed change.",
+      "width": 502,
+      "height": 363,
+      "cue": "Recent Colors sits above Swatch Tiles. The overlapping fill and stroke boxes show which attribute will receive a swatch."
+    },
+    "Properties": {
+      "file": "properties.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/50269269-toggling-scale-stroke-effects-from-properties-pa",
+      "context": "A path is selected. Transform, Appearance, Align, and Quick Actions appear in the docked Properties panel.",
+      "versionEvidence": "The July 31, 2025 recording published with this report shows Adobe Illustrator 2025 in the desktop title bar. The frame precedes the action described in the report.",
+      "width": 330,
+      "height": 836,
+      "cue": "The selection type appears at the top. Look below it for the grouped Transform, Appearance, and Quick Actions controls."
+    },
+    "Character": {
+      "file": "character.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/49771289-color-picker-picks-a-color-behind-the-ok-button",
+      "context": "Expanded Character panel with font, size, spacing, scale, case, baseline, language, and anti-aliasing controls.",
+      "versionEvidence": "The May 2025 report identifies Illustrator 29.4 on macOS. The original 4084-pixel-wide screen recording shows this docked, active Character panel.",
+      "width": 522,
+      "height": 389,
+      "cue": "The font family and style sit above paired fields for size, leading, kerning, and tracking. Their small type symbols identify each control."
+    },
+    "Paragraph": {
+      "file": "paragraph.webp",
+      "source": "https://community.adobe.com/questions-652/i-can-t-find-the-paragraph-rules-panel-in-illustrator-2025-814211",
+      "context": "Expanded Paragraph panel showing alignment, lists, indents, paragraph spacing and Hyphenate.",
+      "versionEvidence": "The author explicitly identifies Illustrator 2025 in the January 2025 original post. This is their own Illustrator panel, cropped before the flyout menu; a second image in that post depicts InDesign and was excluded.",
+      "width": 420,
+      "height": 395,
+      "cue": "Alignment and justification run across the top. Indents and paragraph spacing appear as fields below them."
+    },
+    "Symbols": {
+      "file": "symbols.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/50557881-selection-reset-after-expand-dynamic-symbol",
+      "context": "Light UI with one static and one dynamic symbol. The small plus marks the dynamic symbol.",
+      "versionEvidence": "The report mentions several releases, but the screen recording itself identifies Adobe Illustrator 2025 in the application title bar. This frame shows only the English Symbols panel.",
+      "width": 361,
+      "height": 391,
+      "cue": "The tiles are stored symbol definitions. The footer holds the commands for managing those definitions and their instances."
+    },
+    "Pathfinder": {
+      "file": "pathfinder.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/50210007-illustrator-froze-when-adjust-object-in-transfor",
+      "context": "Shape Modes and Expand above the six Pathfinder commands.",
+      "versionEvidence": "The author specifies Illustrator 2025 version 29.6.1. This is a perspective-corrected crop of the photographed display in the accompanying recording.",
+      "label": "2025 reference photo",
+      "width": 320,
+      "height": 188,
+      "cue": "Shape Modes has four icons on the first row. The separate row below contains the six Pathfinder operations."
+    },
+    "Transform": {
+      "file": "transform.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/50210007-illustrator-froze-when-adjust-object-in-transfor",
+      "context": "Object X, Y, W, H, angle, shear, reference point, and scaling checkboxes. The pointer rests on the Y field.",
+      "versionEvidence": "The author specifies Illustrator 2025 version 29.6.1. This is a perspective-corrected crop of the photographed display in the accompanying recording.",
+      "label": "2025 reference photo",
+      "width": 320,
+      "height": 425,
+      "cue": "Look for the nine-point reference square beside X and Y, and the linked W and H fields to its right."
+    },
+    "Transparency": {
+      "file": "transparency.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/49690523-images-within-opacity-masks-shift",
+      "context": "The Transparency tab shows a selected artwork thumbnail linked to its mask, with Normal blending, 100% opacity, Release, Clip, and Invert Mask.",
+      "versionEvidence": "The author explicitly identifies Illustrator 29.4 and attaches the original screenshot labeled Bugged (1).png. The displayed tab is the standalone English Transparency panel.",
+      "width": 232,
+      "height": 136,
+      "cue": "The artwork and opacity mask have separate thumbnails. The link sits between them, with Clip and Invert Mask to the right."
+    },
+    "Paragraph Styles": {
+      "file": "paragraph-styles.webp",
+      "source": "https://www.adobe.com/learn/illustrator/web/typographic-flyer-design",
+      "context": "Adobe Illustrator 2025 (Beta) shows the Normal Paragraph Style and two custom styles.",
+      "versionEvidence": "Adobe Learn published this recording in February 2025. The application title explicitly reads Adobe Illustrator 2025 (Beta). Adobe’s production documentation shows the same style list, Create New Style and Delete Selected Styles controls.",
+      "label": "2025 beta reference",
+      "supportingSource": "https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/create-and-edit-character-and-paragraph-styles.html",
+      "width": 363,
+      "height": 227,
+      "cue": "Look for the bracketed default paragraph style and the named styles beneath it. The highlighted row marks the active style."
+    },
+    "Stroke": {
+      "file": "stroke.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/49832532-strokes-with-a-profile-and-have-the-rounded-corner",
+      "context": "Expanded desktop Stroke panel with weight, cap, corner, alignment, dash pattern, arrowhead and width profile controls.",
+      "versionEvidence": "May 2, 2025 desktop screenshot. The app build is unspecified. Adobe’s desktop Stroke documentation confirms the visible control groups.",
+      "label": "Desktop reference",
+      "supportingSource": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/apply-stroke-color-width-and-alignment.html",
+      "width": 232,
+      "height": 360,
+      "cue": "The cap, corner, and stroke-alignment buttons each form a distinct row. Arrowheads and the width profile sit farther down."
+    },
+    "Glyphs": {
+      "file": "glyphs.webp",
+      "source": "https://illustrator.uservoice.com/forums/601447-illustrator-desktop-bugs/suggestions/49987458-touch-type-s-alternate-glyphs-panel-should-ignore",
+      "context": "The Glyphs panel shows alternate forms of A in Bookmania Bold Italic, the font and style selectors, and the two zoom controls.",
+      "versionEvidence": "June 3, 2025 desktop screenshot. The author does not state the build. The panel controls match the Illustrator 2025 (Beta) application visible in Adobe’s February 2025 typography recording and Adobe’s production desktop Glyphs guide.",
+      "label": "Desktop reference",
+      "supportingSource": "https://helpx.adobe.com/illustrator/desktop/design-with-text/special-characters-glyphs/glyphs-panel-overview.html",
+      "width": 685,
+      "height": 339,
+      "cue": "The font’s characters appear as individual tiles. The available shapes change when you select a different font or subset."
+    },
+    "Navigator": {
+      "file": "navigator.webp",
+      "source": "https://community.adobe.com/questions-652/issue-with-navigator-panel-815404",
+      "context": "English desktop Navigator at 385.04%. The open file includes a large empty area, so the artwork and red viewport outline sit near the upper-right corner.",
+      "versionEvidence": "The screenshot author explicitly identifies Adobe Illustrator 2025 in the same April 9, 2025 Adobe Community thread.",
+      "width": 323,
+      "height": 228,
+      "cue": "The red outline inside the miniature document marks the visible area. The percentage at the bottom reports magnification."
+    },
+    "Graphic Styles": {
+      "file": "graphic-styles.webp",
+      "source": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/apply-graphic-styles/apply-graphic-styles.html",
+      "context": "Graphic Styles in thumbnail view, with the library, break link, new style and delete controls in the footer.",
+      "versionEvidence": "Adobe Help published this native desktop panel example on October 27, 2025. The exact Illustrator build is unspecified. The two co-registered Adobe screenshots of the identical panel were used to remove the teaching callouts; companion source https://helpx.adobe.com/illustrator/desktop/special-effects-styles/apply-graphic-styles/work-with-graphic-style-libraries.html.",
+      "label": "Desktop reference",
+      "width": 615,
+      "height": 553,
+      "cue": "The square tiles preview complete appearances. The footer holds the commands for working with styles."
+    },
+    "Character Styles": {
+      "file": "character-styles.webp",
+      "source": "https://helpx.adobe.com/ph_fil/illustrator/using/character-paragraph-styles.html",
+      "context": "The active Character Styles tab shows [Normal Character Style], Character Style 1+ with a local override, and controls to load, create and delete styles.",
+      "versionEvidence": "Adobe’s English Illustrator desktop guide shows this precise panel. Its image metadata dates to December 12, 2022, and it appears in Adobe’s July 2024 guide. The pictured build predates Illustrator 29.",
+      "label": "Desktop reference",
+      "width": 430,
+      "height": 311,
+      "cue": "The panel lists reusable character styles by name. A selected row shows the current character style."
+    }
+  },
+  "ps": {
+    "Clone Source": {
+      "file": "clone-source.webp",
+      "source": "https://community.adobe.com/questions-712/did-adobe-kill-brush-rotation-shortcuts-1176715",
+      "context": "Five sample slots, transform settings, and overlay controls.",
+      "versionEvidence": "Photoshop 2025 is visible in the source. The February 2025 recording identifies Photoshop 26.3.",
+      "width": 269,
+      "height": 369,
+      "cue": "Five stamp buttons store sample sources. The remaining controls set the source offset, scale, rotation, and overlay."
+    },
+    "Color": {
+      "file": "color.webp",
+      "source": "https://community.adobe.com/questions-712/moving-docking-history-panel-1174523",
+      "context": "Hue Cube with foreground and background chips and a vertical hue strip.",
+      "versionEvidence": "The November 2024 post identifies version 26.0.0 and names this attachment Photoshop_2025.jpg.",
+      "width": 287,
+      "height": 257,
+      "cue": "The overlapping foreground and background squares sit beside a color field and a vertical hue strip."
+    },
+    "Brushes": {
+      "file": "brushes.webp",
+      "source": "https://api.pageplace.de/preview/DT0400.9780135376386_A50665727/preview-9780135376386_A50665727.pdf#page=42",
+      "context": "Special Effects Brushes expanded. Brush presets and stroke thumbnails are visible.",
+      "versionEvidence": "Official Adobe Photoshop Classroom in a Book, 2025 Release, chapter 1, printed page 33.",
+      "width": 336,
+      "height": 333,
+      "cue": "Brush folders open into preset thumbnails with stroke samples. The search field helps locate a named preset."
+    },
+    "Brush Settings": {
+      "file": "brush-settings.webp",
+      "source": "https://community.adobe.com/questions-712/brushes-changed-again-1177007",
+      "context": "Brush Tip Shape selected, with dynamics, spacing and the stroke preview visible.",
+      "versionEvidence": "Adobe Community Expert’s February 23, 2025 desktop screenshot, within the 2025 release cycle. The controls agree with Adobe’s desktop Brush Settings illustration.",
+      "label": "Desktop reference",
+      "width": 420,
+      "height": 621,
+      "cue": "Brush Tip Shape is selected in the left list. The settings and spacing slider affect the stroke preview at the bottom."
+    },
+    "Character": {
+      "file": "character.webp",
+      "source": "https://community.adobe.com/questions-712/photoshop-changed-some-glyphs-1175010",
+      "context": "Character tab with leading, kerning, tracking, faux styles and OpenType controls.",
+      "versionEvidence": "The December 2024 Windows screenshot is from the 2025 release period. The control arrangement is independently corroborated by a May 2025 Photoshop 2025 typography demonstration.",
+      "label": "Desktop reference",
+      "width": 217,
+      "height": 240,
+      "cue": "Look for the pair of font menus, the size and leading fields, and the row of type-style buttons."
+    },
+    "Actions": {
+      "file": "actions.webp",
+      "source": "https://static1.squarespace.com/static/56570b4be4b0f33a7ac7e868/t/68e510ee8d7e8c14a86f34a4/1759842542068/Photoshop%2BPro%2BToolkit%2BStream%2BDeck%2BV4.0.pdf#page=7",
+      "context": "Action sets above the Stop, Record, Play, New Set, New Action, and Delete controls.",
+      "versionEvidence": "Installation guide dated October 7, 2025 shows the Photoshop 2025 preset directory beside this native panel. The 26.6.1 control strip is corroborated by the May Adobe Community discussion.",
+      "label": "Desktop reference",
+      "width": 422,
+      "height": 342,
+      "cue": "Disclosure triangles open action sets. The circular Record and triangular Play controls sit in the footer."
+    },
+    "Adjustments": {
+      "file": "adjustments.webp",
+      "source": "https://community.adobe.com/questions-712/photography-workspace-keeps-disappearing-1619362?postid=7644347#post7644347",
+      "context": "Single adjustments is active in the Photography workspace. The native grid shows Brightness/Contrast, Levels, Curves and six other adjustments above the scroll boundary.",
+      "versionEvidence": "The source includes the Windows workspace screenshot and its matching System Info. The application reports Adobe Photoshop 26.11.2, final release, November 17, 2025 build.",
+      "width": 433,
+      "height": 517,
+      "cue": "The Single adjustments tab displays individual adjustment icons. Look for the sun for Brightness/Contrast and the histogram-shaped Levels control."
+    },
+    "Gradients": {
+      "file": "gradients.webp",
+      "source": "https://community.adobe.com/questions-712/gradient-tool-going-to-bottom-1180254",
+      "context": "Search Gradients above the default groups and a custom folder with its gradient thumbnail.",
+      "versionEvidence": "The July 6, 2025 Adobe Community Expert screenshot series shows this desktop panel twice. The unobscured tab strip and panel body come from the same open panel, aligned pixel-for-pixel.",
+      "label": "Desktop reference",
+      "width": 316,
+      "height": 538,
+      "cue": "The panel lists gradient preset folders such as Blues and Purples. Opening a folder reveals its ramp previews."
+    },
+    "Channels": {
+      "file": "channels.webp",
+      "source": "https://community.adobe.com/questions-712/how-can-i-convert-color-into-this-format-1177092",
+      "context": "Light macOS interface with the RGB composite and Red, Green and Blue channel rows, visibility eyes, and individual thumbnail previews.",
+      "versionEvidence": "The February 2025 demonstration shows Photoshop 2025 in both macOS menu and application title bars. A second dark Windows capture in the same thread confirms the same controls.",
+      "width": 321,
+      "height": 225,
+      "cue": "The composite RGB row sits above separate Red, Green, and Blue rows, each with a grayscale thumbnail and an eye."
+    },
+    "Glyphs": {
+      "file": "glyphs.webp",
+      "source": "https://helpx.adobe.com/ie/photoshop/desktop/text-typography/characters-glyphs/add-glyphs.html",
+      "context": "Arial with recent glyphs, family and style selectors, Entire Font, a character grid and the bottom sizing controls.",
+      "versionEvidence": "Adobe’s English screenshot was on its image server by October 27, 2025. Its recent-glyph strip, fields, grid and footer match the version-specific Photoshop 2025 ENI reference (Texte, Utiliser les glyphes, figure P230-1). The Adobe image has no embedded patch number.",
+      "label": "Desktop reference",
+      "width": 370,
+      "height": 604,
+      "cue": "Each character occupies a light tile. The font and style controls above the grid determine the glyphs available."
+    },
+    "History": {
+      "file": "history.webp",
+      "source": "https://helpx.adobe.com/photoshop/desktop/get-started/set-up-toolbars-panels/history-panel-overview.html",
+      "context": "The document snapshot appears above Open and New Type Layer, with new document, camera, and trash controls below.",
+      "versionEvidence": "Adobe’s English illustration was on its image server by October 27, 2025. The tab, snapshot, action list and three bottom controls agree with the version-specific Photoshop 2025 ENI workbook’s Historique chapter. The minor build is not shown in Adobe’s screenshot.",
+      "label": "Desktop reference",
+      "width": 254,
+      "height": 227,
+      "cue": "Read the sequence of edits from the opening state down to the highlighted step. The camera at the bottom takes a snapshot."
+    },
+    "Histogram": {
+      "file": "histogram.webp",
+      "source": "https://community.adobe.com/questions-712/photography-workspace-keeps-disappearing-1619362?postid=7644347#post7644347",
+      "context": "The Photography workspace shows the active Histogram tab and a populated composite color histogram for a 16-bit RGB photo.",
+      "versionEvidence": "The source includes the Windows workspace screenshot and its matching System Info. The application reports Adobe Photoshop 26.11.2, final release, November 17, 2025 build.",
+      "width": 433,
+      "height": 267,
+      "cue": "The colored graph shows the distribution of tones from dark on the left to light on the right. Overlapping color channels appear in a single graph."
+    },
+    "Swatches": {
+      "file": "swatches.webp",
+      "source": "https://api.pageplace.de/preview/DT0400.9780135376386_A50665727/preview-9780135376386_A50665727.pdf#page=44",
+      "context": "Pastel swatches expanded in the Swatches tab",
+      "versionEvidence": "Adobe Photoshop Classroom in a Book 2025 Release, Conrad Chavez, Adobe Press, lesson 1, page 44 of the publisher preview.",
+      "width": 299,
+      "height": 313,
+      "cue": "Solid color chips appear within named folders. Here the Pastel folder is expanded to show its swatches."
+    },
+    "Layers": {
+      "file": "layers.webp",
+      "source": "https://api.pageplace.de/preview/DT0400.9780135376386_A50665727/preview-9780135376386_A50665727.pdf#page=41",
+      "context": "Document layers with type, paint, shape, fill and background rows",
+      "versionEvidence": "Adobe Photoshop Classroom in a Book 2025 Release, Conrad Chavez, Adobe Press, lesson 1, page 41 of the publisher preview.",
+      "width": 270,
+      "height": 325,
+      "cue": "Look for the Kind filter and the separate Opacity and Fill fields. In the stack, the eye toggles visibility and a second thumbnail indicates a mask."
+    },
+    "Navigator": {
+      "file": "navigator.webp",
+      "source": "https://api.pageplace.de/preview/DT0400.9780135376386_A50665727/preview-9780135376386_A50665727.pdf#page=29",
+      "context": "Navigation preview and zoom controls for the sample document",
+      "versionEvidence": "Adobe Photoshop Classroom in a Book 2025 Release, Conrad Chavez, Adobe Press, lesson 1, page 29 of the publisher preview.",
+      "width": 200,
+      "height": 146,
+      "cue": "The colored view box sits inside the document thumbnail. The percentage and zoom slider appear underneath."
+    },
+    "Properties": {
+      "file": "properties.webp",
+      "source": "https://www.umass.edu/landscape-planning/media/1926/download#page=14",
+      "context": "Layer Mask selected. The Properties panel shows Density, Feather and Select and Mask.",
+      "versionEvidence": "The University of Massachusetts Amherst Landscape Architecture & Regional Planning lesson shows the Adobe Photoshop 2025 title in the same captured desktop workspace.",
+      "width": 288,
+      "height": 364,
+      "cue": "With a layer mask selected, the panel shows its thumbnail, Density and Feather sliders, and Select and Mask."
+    },
+    "Patterns": {
+      "file": "patterns.webp",
+      "source": "https://community.adobe.com/questions-712/no-pre-set-patterns-in-photoshop-1181877",
+      "context": "Trees, Grass, Water and Legacy Patterns and More, with custom pattern thumbnails.",
+      "versionEvidence": "Adobe Community Expert Trevor Dennis demonstrates his own Windows Patterns panel and the matching Adobe Photoshop 2025 Presets/Patterns folder in the same August 26, 2025 walkthrough.",
+      "width": 303,
+      "height": 403,
+      "cue": "Expanded folders reveal square tiles of repeating artwork. The thumbnails display the pattern itself."
+    },
+    "Info": {
+      "file": "info.webp",
+      "source": "https://www.youtube.com/watch?v=9V98Qho2ZG4",
+      "context": "Info panel while sampling RGB and hexadecimal colors; coordinates, document size and tool hints are visible.",
+      "versionEvidence": "The macOS application menu in the same May 2025 tutorial frame reads Photoshop 2025.",
+      "width": 143,
+      "height": 193,
+      "cue": "The eyedroppers have separate numeric readouts. The coordinates and dimensions occupy the row below them."
+    },
+    "Timeline": {
+      "file": "timeline.webp",
+      "source": "https://www.youtube.com/watch?v=-hdGw7Aqd2g",
+      "context": "Frame Animation mode with six frames, frame delays, looping and playback controls.",
+      "versionEvidence": "This July 2025 video lesson is explicitly titled Photoshop 2025, Lesson 23, Frame-by-Frame Animation, Timeline, GIF Creation & Animation Types.",
+      "width": 344,
+      "height": 128,
+      "cue": "In frame animation mode, each numbered frame has a delay beneath its thumbnail. The looping and playback controls sit below the strip."
+    },
+    "Paragraph": {
+      "file": "paragraph.webp",
+      "source": "https://helpx.adobe.com/ie/photoshop/desktop/text-typography/get-started-with-text/setup-paragraph-formatting.html",
+      "context": "Alignment, justification, indents, paragraph spacing, Hyphenate, and Bullets and Numbering. The application title bar is outside Adobe’s crop.",
+      "versionEvidence": "Adobe’s native image metadata dates the published asset to October 27, 2025. Its Paragraph controls were available in Photoshop 26.x. The pictured build is unprinted.",
+      "label": "Desktop reference",
+      "width": 287,
+      "height": 289,
+      "cue": "The top row controls alignment and justification. The fields below it control indents and spacing for whole paragraphs."
+    },
+    "Paths": {
+      "file": "paths.webp",
+      "source": "https://helpx.adobe.com/uk/photoshop/desktop/text-typography/text-on-paths-shapes/convert-text-to-shapes-or-work-paths.html",
+      "context": "The active Paths panel shows the vector thumbnail and the named Lorem Ipsum Shape Path. The application title bar and the panel footer are outside Adobe’s image.",
+      "versionEvidence": "Adobe’s native image metadata dates this reference to October 27, 2025. The article identifies the shape-path workflow. The pictured build is unprinted.",
+      "label": "Desktop reference",
+      "width": 340,
+      "height": 165,
+      "cue": "A path row has an outline thumbnail and a name. This example shows a saved shape path."
+    },
+    "Layer Comps": {
+      "file": "layer-comps.webp",
+      "source": "https://helpx.adobe.com/ie/photoshop/desktop/create-manage-layers/create-layer-compositions/create-and-manage-layer-comps.html",
+      "context": "Layer Comps panel with three saved compositions and the apply, capture, update, new, and delete controls.",
+      "versionEvidence": "Adobe Photoshop desktop Help illustrates this panel in its English guide. The same image appeared in earlier releases. The source does not identify it as Photoshop 26.x.",
+      "label": "Desktop reference",
+      "width": 264,
+      "height": 199,
+      "cue": "Each named row stores a version of the document’s layer settings. The left column indicates the applied composition."
+    },
+    "Styles": {
+      "file": "styles.webp",
+      "source": "https://pdaba.edu.ua/wp-content/uploads/2025/01/dras-1-kurs-inform-tehnologiyi-metodychka-2024.pdf#page=49",
+      "context": "The Styles panel with its search field and the expanded Basics, Natural, and Fur preset folders.",
+      "versionEvidence": "English desktop capture in K. O. Fomina’s design-course guide, figure 25. The PDF was finalized November 13, 2024 and published under a January 2025 path. The application build is unspecified.",
+      "label": "Desktop reference",
+      "width": 455,
+      "height": 744,
+      "cue": "The search field sits above folders of preset effects. Each small tile previews a complete layer style."
+    }
+  },
+  "id": {
+    "Align": {
+      "file": "align.webp",
+      "width": 207,
+      "height": 223,
+      "source": "https://lib.msu.edu/sites/default/files/publishing-services/indesign-resources-publishing-services/indesignworkshop2023.pdf#page=46",
+      "context": "The expanded panel shows both object alignment and spacing controls.",
+      "versionEvidence": "Michigan State University Libraries’ 2023 InDesign workshop shows this native desktop panel. The Align To menu is closed in the capture. InDesign 20.4 added Align to Bleed to that menu.",
+      "cue": "Align Objects lines up edges or centers. The separate Distribute Objects and Distribute Spacing rows control the arrangement of several objects.",
+      "label": "Desktop reference"
+    },
+    "Cell Styles": {
+      "file": "cell-styles.webp",
+      "width": 269,
+      "height": 232,
+      "context": "The Weekend cell style is selected in a calendar.",
+      "cue": "[None] and Weekend appear in the list. The highlighted row shows which style is applied to the selected cell.",
+      "versionEvidence": "Envato Tuts+ published this desktop tutorial before the 2025 release. The screenshot demonstrates the controls in the pictured panel state.",
+      "source": "https://design.tutsplus.com/tutorials/how-to-create-a-table-in-indesign--cms-41210",
+      "label": "Desktop reference"
+    },
+    "Character": {
+      "file": "character.webp",
+      "width": 242,
+      "height": 236,
+      "context": "Character and Character Styles are docked together. Minion Pro Regular is active.",
+      "cue": "Font family and style occupy the first two rows. Size and leading share a row, followed by kerning and tracking.",
+      "versionEvidence": "Indiana University’s Windows InDesign Basics handout identifies the panel. It does not specify the application build.",
+      "source": "https://ittrainingcontent.iu.edu/training/indba/files/pc/add-format-text.html",
+      "label": "Desktop reference"
+    },
+    "Character Styles": {
+      "file": "character-styles.webp",
+      "width": 263,
+      "height": 287,
+      "context": "The Red Italic style is selected in the Bistro & Bar lesson.",
+      "cue": "[None] sits above the named character style. The blue row identifies the style applied to the selected characters.",
+      "versionEvidence": "Adobe InDesign Classroom in a Book 2025 Release, lesson 2. The publisher’s 2025 example and its 2024 counterpart use distinct screen captures. Printed page 44 shows Red Italic selected.",
+      "source": "https://ptgmedia.pearsoncmg.com/images/9780135377451/samplepages/9780135377451_Sample.pdf#page=22",
+      "label": "2025 screenshot"
+    },
+    "Color": {
+      "file": "color.webp",
+      "width": 240,
+      "height": 180,
+      "source": "https://lindojadisain.ee/InDesign/InDesign_CC2025.pdf#page=45",
+      "context": "CMYK Color panel in a light workspace, with editable percentages and the spectrum along the bottom.",
+      "versionEvidence": "Maris Lindoja’s 2025 InDesign course reproduces this English desktop panel. The same picture appears in the 2022 course, so it is supplementary.",
+      "label": "Desktop reference",
+      "cue": "Four process-color sliders sit above the spectrum. The overlapping fill and stroke controls are at the left."
+    },
+    "Effects": {
+      "file": "effects.webp",
+      "width": 243,
+      "height": 218,
+      "source": "https://lindojadisain.ee/InDesign/InDesign_CC2025.pdf#page=47",
+      "context": "Expanded object effects with the Stroke row selected, Overlay blending, and 50% opacity.",
+      "versionEvidence": "Maris Lindoja’s 2025 InDesign course reproduces this English desktop panel. The image is also in the 2022 edition.",
+      "label": "Desktop reference",
+      "cue": "Object expands to Stroke, Fill, and Text. The selected Stroke row shows its own blend mode and opacity."
+    },
+    "Glyphs": {
+      "file": "glyphs.webp",
+      "width": 442,
+      "height": 395,
+      "context": "Swash alternates for Adobe Garamond Pro Italic in the light interface.",
+      "cue": "The Show filter reads Swash. The grid displays individual letterforms, with the font family, style, and zoom controls beneath it.",
+      "versionEvidence": "The 2025 Lindoja InDesign teaching guide reproduces the same panel capture found in its 2023 edition. The exact application build was not identified.",
+      "source": "https://lindojadisain.ee/InDesign/InDesign_CC2025.pdf#page=35",
+      "label": "Desktop reference"
+    },
+    "Gradient": {
+      "file": "gradient.webp",
+      "width": 245,
+      "height": 178,
+      "source": "https://lindojadisain.ee/InDesign/InDesign_CC2025.pdf#page=47",
+      "context": "A linear blue gradient with an angled ramp, midpoint, and two color stops.",
+      "versionEvidence": "Maris Lindoja’s 2025 InDesign course reproduces this English desktop panel. Its original pixels also appear in the 2022 course.",
+      "label": "Desktop reference",
+      "cue": "The Type menu is above Location and Angle. The diamond above the ramp marks the midpoint. The squares below it are color stops."
+    },
+    "Hyperlinks": {
+      "file": "hyperlinks.webp",
+      "width": 606,
+      "height": 838,
+      "source": "https://community.adobe.com/questions-671/hyperlinks-not-showing-up-in-hyperlinks-pane-893952",
+      "context": "Hyperlinks in a dark workspace with a URL entry, a local destination, and a web link with a green status indicator.",
+      "versionEvidence": "The original poster provides the screenshot and explicitly reports Adobe InDesign 20.0.1 on macOS Sequoia. Only the native Hyperlinks panel is included.",
+      "label": "2025 screenshot",
+      "cue": "Look for the URL box and the status column. A green dot marks a reachable web destination."
+    },
+    "Layers": {
+      "file": "layers.webp",
+      "width": 516,
+      "height": 365,
+      "source": "https://helpx.adobe.com/indesign/desktop/create-and-organize-pages/manage-layers/about-layers.html",
+      "context": "Three named layers with the Text layer active on page 2.",
+      "versionEvidence": "Adobe’s InDesign desktop guide shows the native Layers panel. The screenshot does not identify the installed release.",
+      "cue": "The eye column controls visibility. A colored strip marks each layer, and the pen identifies the active layer.",
+      "label": "Desktop reference"
+    },
+    "Links": {
+      "file": "links.webp",
+      "width": 252,
+      "height": 390,
+      "source": "https://www.adobe.com/learn/indesign/web/link-graphics",
+      "context": "An externally linked photograph is selected, with its Link Info section expanded.",
+      "versionEvidence": "Adobe’s desktop tutorial supplies this original Links screenshot. It predates the 2025 release and illustrates the shared list and Link Info controls.",
+      "cue": "The file list shows image thumbnails and filenames. The expanded Link Info section reports the selected file’s status and properties.",
+      "label": "Desktop reference"
+    },
+    "Object Styles": {
+      "file": "object-styles.webp",
+      "width": 210,
+      "height": 147,
+      "context": "The Green Stroke and Drop Shadow style is selected for the lesson’s text frames.",
+      "cue": "The list includes [Basic Graphics Frame] and [Basic Text Frame]. Named object styles appear in the same list.",
+      "versionEvidence": "Adobe InDesign Classroom in a Book 2025 Release, lesson 2. The publisher’s 2025 example and its 2024 counterpart use distinct screen captures. Printed page 51 shows the named object style applied.",
+      "source": "https://ptgmedia.pearsoncmg.com/images/9780135377451/samplepages/9780135377451_Sample.pdf#page=29",
+      "label": "2025 screenshot"
+    },
+    "Pages": {
+      "file": "pages.webp",
+      "width": 279,
+      "height": 469,
+      "source": "https://community.adobe.com/questions-671/page-numbers-don-t-match-894778",
+      "context": "Parent pages and a selected two-page spread in a floating Pages panel.",
+      "versionEvidence": "Barb Binder identifies InDesign 20.1 as the production build she used for this example in the January 2025 Adobe Community discussion.",
+      "cue": "The divider separates parent thumbnails from document spreads. The two blue thumbnails below it form a facing-page spread.",
+      "label": "2025 screenshot"
+    },
+    "Paragraph": {
+      "file": "paragraph.webp",
+      "width": 242,
+      "height": 325,
+      "context": "Expanded Windows panel with alignment, indents, spacing, shading, border, and hyphenation.",
+      "cue": "Look for the alignment buttons across the top. The indent and spacing fields come below them, and Hyphenate appears near the bottom.",
+      "versionEvidence": "Indiana University’s Windows InDesign Basics handout identifies the panel. It does not specify the application build.",
+      "source": "https://ittrainingcontent.iu.edu/training/indba/files/pc/add-format-text.html",
+      "label": "Desktop reference"
+    },
+    "Paragraph Styles": {
+      "file": "paragraph-styles.webp",
+      "width": 191,
+      "height": 174,
+      "context": "Body Copy is selected in the course’s garden publication.",
+      "cue": "The list includes [Basic Paragraph], Large Headline, and Body Copy. The highlighted row identifies the paragraph style at the insertion point.",
+      "versionEvidence": "David Blatner’s public InDesign 2025 Essential Training lesson, 5:02. The application title reads Adobe InDesign 2025.",
+      "source": "https://www.linkedin.com/learning/indesign-2025-essential-training/importing-text-24949205",
+      "label": "2025 screenshot"
+    },
+    "Preflight": {
+      "file": "preflight.webp",
+      "width": 273,
+      "height": 483,
+      "source": "https://ptgmedia.pearsoncmg.com/images/9780135377451/samplepages/9780135377451_Sample.pdf#page=30",
+      "context": "The embedded Mailhouse profile reports 13 color-space errors, with details open for one text frame.",
+      "versionEvidence": "Adobe InDesign Classroom in a Book 2025 Release, printed page 52, illustrates the Preflight panel in the sample lesson.",
+      "cue": "The profile selector sits above a tree of errors. Select a row to read its problem and suggested fix in the Info section.",
+      "label": "2025 screenshot"
+    },
+    "Properties": {
+      "file": "properties.webp",
+      "width": 202,
+      "height": 427,
+      "source": "https://www.linkedin.com/learning/indesign-2025-essential-training/getting-started-24946719",
+      "context": "The Essentials workspace with no object selected in a one-page Letter document.",
+      "versionEvidence": "David Blatner’s InDesign 2025 Essential Training, Getting started, at 1:42. The application title reads Adobe InDesign 2025.",
+      "cue": "No Selection appears above the Document section. Page size, margins, guides and quick actions are available in this state.",
+      "label": "2025 screenshot"
+    },
+    "Separations Preview": {
+      "file": "separations-preview.webp",
+      "width": 302,
+      "height": 355,
+      "source": "https://indesign.uservoice.com/forums/601180-adobe-indesign-bugs/suggestions/50055513-separations-preview-is-not-displaying-any-values",
+      "context": "Separations view with the CMYK plates and a Foil Gold spot plate. The percentage readouts are blank in this particular capture.",
+      "versionEvidence": "The report discusses InDesign 20.3 and 20.3.1 on Windows 11, and says it was also reproduced with 19.x. The screenshot does not identify its installed build.",
+      "label": "Desktop reference",
+      "cue": "The View menu reads Separations. Rows with eye icons show Cyan, Magenta, Yellow, Black, and the spot plate."
+    },
+    "Stroke": {
+      "file": "stroke.webp",
+      "width": 190,
+      "height": 272,
+      "source": "https://www.linkedin.com/learning/indesign-2025-essential-training/stroking-and-filling-frames-and-paths-24945838?start=239",
+      "context": "Expanded Stroke panel with a 6 pt stroke, cap and join icons, arrowhead selectors, and Gap Color.",
+      "versionEvidence": "David Blatner’s InDesign 2025 Essential Training, 3:59. Adobe InDesign 2025 is visible in the application title bar.",
+      "label": "2025 screenshot",
+      "cue": "Look for Weight and the three Cap icons at the top. Type, Start/End, Scale, and Gap Color are farther down."
+    },
+    "Swatches": {
+      "file": "swatches.webp",
+      "width": 190,
+      "height": 212,
+      "source": "https://www.linkedin.com/learning/indesign-2025-essential-training/stroking-and-filling-frames-and-paths-24945838?start=166",
+      "context": "Swatches in the Advanced workspace with a process green selected and its tint set to 20%.",
+      "versionEvidence": "David Blatner’s InDesign 2025 Essential Training, 2:46. The application title bar in the source reads Adobe InDesign 2025.",
+      "label": "2025 screenshot",
+      "cue": "The Tint field sits above the color chips. The blue highlight marks the selected process swatch."
+    },
+    "Table": {
+      "file": "table.webp",
+      "width": 392,
+      "height": 353,
+      "context": "Four rows and one column in a calendar table. Cell rotation, vertical alignment, and inset fields are visible.",
+      "cue": "The row and column counts are at the top. The middle rows control cell height and width, and the chain at the bottom links the inset values.",
+      "versionEvidence": "Envato Tuts+ published this desktop tutorial before the 2025 release. The screenshot demonstrates the controls in the pictured panel state.",
+      "source": "https://design.tutsplus.com/tutorials/how-to-create-a-table-in-indesign--cms-41210",
+      "label": "Desktop reference"
+    },
+    "Table Styles": {
+      "file": "table-styles.webp",
+      "width": 259,
+      "height": 234,
+      "context": "[Basic Table] and Table Style 1 in the docked Table Styles tab. The tutorial highlights Create New Style.",
+      "cue": "The list names styles for the whole table. The yellow annotation marks the control for creating another style.",
+      "versionEvidence": "Redokun’s desktop table-styles tutorial shows the Table Styles tab and its footer. The application build is unconfirmed.",
+      "source": "https://redokun.com/blog/indesign-table-styles",
+      "label": "Desktop reference"
+    },
+    "Text Wrap": {
+      "file": "text-wrap.webp",
+      "width": 302,
+      "height": 359,
+      "source": "https://www.montilladesign.com/post/how-to-use-subject-aware-text-wrap-in-adobe-indesign",
+      "context": "The object-shape wrap mode is active, with Select Subject as the contour and a highlighted 22 px offset.",
+      "versionEvidence": "Angelo Montilla’s September 2025 desktop tutorial shows the English panel. The installed release is not visible in this still.",
+      "cue": "The five shape buttons choose the wrapping method. Wrap To controls the sides that accept text, and Type chooses the contour.",
+      "label": "Desktop reference"
+    },
+    "Transform": {
+      "file": "transform.webp",
+      "width": 207,
+      "height": 129,
+      "source": "https://lib.msu.edu/sites/default/files/publishing-services/indesign-resources-publishing-services/indesignworkshop2023.pdf#page=46",
+      "context": "The panel is shown with no object selected, leaving measurement fields empty.",
+      "versionEvidence": "Michigan State University Libraries’ 2023 InDesign workshop shows this earlier native Transform panel with the same core measurement controls.",
+      "cue": "The nine-point grid sets the reference point. X and Y locate it, while W and H show the selected object’s dimensions.",
+      "label": "Desktop reference"
+    }
+  }
+}
